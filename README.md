@@ -5,7 +5,9 @@ The project follows professional software engineering practices by separating th
 the notebook for execution and visualization.
 
 ⚙️ Pipeline Phases
+
 The data preparation process is divided into five distinct, sequential phases:
+
 Phase 1: Data Collection & Initial Analysis: Load the raw data and perform initial data quality checks.
 
 Phase 2: Data Cleaning: Treat implicit missing values (zeros) using Median Imputation and constrain extreme outliers using IQR Capping.
